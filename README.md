@@ -88,3 +88,20 @@ int classe = prediction(features, 3);         // 0=pas cher, 1=cher
 int classe_arbre = prediction(features, 3);   // Classification
 float prix_arbre = prediction(features, 3);   // Régression
 ```
+
+## Utilisation complète
+```
+# Entraîner tous les modèles
+python train_model.py
+python train_logistic_model.py  
+python train_decision_tree.py
+
+# Transpiler automatiquement tous les types
+python transpile_simple_model.py
+
+# Tester tous les exécutables
+./linear_regression_model     # Prix continus
+./logistic_regression_model   # Classes binaires (probabiliste)
+./tree_classifier_model       # Classes binaires (règles)
+./tree_regressor_model        # Prix continus (règles)
+```
