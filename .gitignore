@@ -1,0 +1,46 @@
+# Environnements virtuels Python
+.venv/
+venv/
+venv_system/
+env/
+ENV/
+
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Modèles entraînés (optionnel - peuvent être volumineux)
+*.joblib
+*.pkl
+*.pickle
+
+# Exécutables compilés
+linear_regression_model
+logistic_regression_model
+
+# Fichiers temporaires
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# IDE et éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Résultats de tests
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Documentation générée
+docs/_build/
